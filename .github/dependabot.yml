@@ -13,6 +13,10 @@ updates:
         update-types: ["minor", "patch"]
     commit-message:
       prefix: chore
+    ignore:
+      # Pinned to the version the tested Home Assistant ships (see
+      # requirements_test.txt): it moves with Home Assistant, not on its own.
+      - dependency-name: holidays
 
   - package-ecosystem: github-actions
     directory: /

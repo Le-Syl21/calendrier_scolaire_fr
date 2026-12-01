@@ -3,4 +3,4 @@
 pytest-homeassistant-custom-component==0.13.375
 # The version Home Assistant ships (its workday and holiday integrations pin
 # it): bump it with Home Assistant, not before.
-holidays==0.107
+holidays==0.109

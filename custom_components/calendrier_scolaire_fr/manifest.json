@@ -8,5 +8,5 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/Le-Syl21/calendrier_scolaire_fr/issues",
   "requirements": ["holidays>=0.104"],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
